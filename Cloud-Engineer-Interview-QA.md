@@ -1,6 +1,8 @@
+# ✅ Section A – Azure Cloud Architect (200 Questions)
+
+### 1. Basics & Core Concepts (40 Qs)
 
 
-## 1. ## **_Core Concepts & Basics_**
 
 ---
 
@@ -434,13 +436,6 @@ az policy assignment create --name "allowed-regions" --scope /providers/Microsof
 * Show IaC artifacts (Bicep/Terraform/ARM) and a sample policy/blueprint when asked for implementation detail — it demonstrates you can turn design into repeatable code.
 
 ---
-
-If you’d like, I can:
-
-* produce a compact architecture diagram for a HA, compliant financial app (text diagram or Terraform/Bicep starter).
-* provide full ARM/Bicep examples for: (a) storage account locked down with private endpoint + private DNS, (b) policy definition to deny public blob access, or (c) an enterprise-scale landing zone skeleton (management groups, policies, hub VNet).
-
-Tell me which of those three you want first and I’ll produce the complete IaC + CLI steps.
 
 [1]: https://learn.microsoft.com/en-us/azure/virtual-machines/availability?utm_source=chatgpt.com "Availability options for Azure Virtual Machines"
 [2]: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/deployment-models?utm_source=chatgpt.com "Resource Manager and classic deployment - Azure"
